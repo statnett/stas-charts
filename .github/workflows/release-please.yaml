@@ -11,7 +11,7 @@ permissions:
 
 jobs:
   trigger:
-    uses: statnett/github-workflows/.github/workflows/release-please.yaml@00fc44be414012773f65e1d519e68fe603894bc3 # main
+    uses: statnett/github-workflows/.github/workflows/release-please.yaml@9d74fb51f0819bdaa3f991d9f2ea4c6e05b9d8c8 # main
     secrets: inherit
     permissions:
       contents: write
